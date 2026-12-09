@@ -45,7 +45,7 @@ function Header({ isLight, isAccessible, onThemeToggle, onAccessibilityToggle }:
     <header className="site-header fixed inset-x-0 top-0 z-50 border-b border-white/5 bg-black/70 backdrop-blur-md">
       <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-3 sm:px-6 md:flex-nowrap md:py-0">
         <button onClick={() => scrollTo('hero')} className="font-mono text-sm tracking-tight text-white" aria-label="На главную">
-          {'<'}ЦД{' />'}
+          {'<'}main{' />'}
         </button>
         <nav className="order-3 flex w-full items-center gap-5 overflow-x-auto pb-1 md:order-none md:w-auto md:gap-8 md:pb-0" aria-label="Основная навигация">
           {NAV.map((n) => (
