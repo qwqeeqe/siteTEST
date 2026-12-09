@@ -113,7 +113,7 @@ function About() {
             <p className="text-lg leading-relaxed text-white/70">{profile.about}</p>
             <div className="education-card mt-8 flex flex-col gap-5 rounded-xl border border-white/10 p-5 sm:flex-row sm:items-center">
               <div className="education-logo-wrap flex h-32 w-full shrink-0 items-center justify-center overflow-hidden rounded-lg sm:h-28 sm:w-28">
-                <img src="/image.png" alt="Логотип Саянского техникума Стэми" className="h-full w-full object-contain" />
+                <img src="./image.png" alt="Логотип Саянского техникума Стэми" className="h-full w-full object-contain" />
               </div>
               <div>
                 <span className="mono-tag">сейчас обучаюсь</span>
