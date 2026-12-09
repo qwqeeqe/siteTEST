@@ -6,7 +6,7 @@ import { fileURLToPath, URL } from 'node:url';
 export default defineConfig({
   plugins: [react()],
   
-  // ВОТ ЭТА СТРОКА:
+
   base: '/siteTEST/', 
   
   resolve: {
